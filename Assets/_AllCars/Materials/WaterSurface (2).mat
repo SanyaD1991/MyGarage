@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: "WaterSurface (2)"
+  m_Shader: {fileID: 4800000, guid: 3eb1a2ff10104546841266c173607ab5, type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AnisoMap:
+        m_Texture: {fileID: 2800000, guid: 31a2b408ff884c879d5cd00adf6c1114, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Cube:
+        m_Texture: {fileID: 8900000, guid: 19c7429af22845628f6ced8e92b5164e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 8c5e8deaf2114428b4436df559029240, type: 3}
+        m_Scale: {x: 10, y: 10}
+        m_Offset: {x: 0, y: 0}
+    - _SecondaryRefractionTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WaterMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - _CausticsScale: 469.2308
+    - _CausticsStrength: 0.2153846
+    - _DeepWaterCoefficient: 5.5
+    - _EdgeBlendStrength: 50
+    - _EdgeFoamStrength: 0
+    - _Fresnel0: 0.05
+    - _Gloss: 20
+    - _Opaqueness: 0.95
+    - _Parallax: 0.02
+    - _Reflectivity: 1
+    - _Refractivity: 4.03
+    - _Shininess: 20
+    - _WaterAttenuation: 0.31
+    - _normalStrength: 5
+    - _refractionsWetness: 0.7
+    - _yOffset: 0
+    - flowMapOffset0: 0
+    - flowMapOffset1: 0.5
+    - flowTide: 0
+    - halfCycle: 1
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _DeepWaterTint: {r: 0, g: 0.3490612, b: 0.5597015, a: 1}
+    - _ShallowWaterTint: {r: 0.2875134, g: 0.6443741, b: 0.8584906, a: 1}
+    - anisoDirAnimationOffset: {r: -2.703569E-09, g: -0.008297196, b: 0, a: 0}
+    - causticsAnimationColorChannel: {r: 1, g: 0, b: 0, a: 0}
+    - causticsOffsetAndScale: {r: 0.5, g: 0.75, b: 0.25, a: 0.25}

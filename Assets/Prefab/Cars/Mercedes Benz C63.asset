@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10ded167b53a27b4d9325e30de8e2002, type: 3}
+  m_Name: Mercedes Benz C63
+  m_EditorClassIdentifier: 
+  _name: Mercedes Benz C63
+  _id: 25
+  _icon: {fileID: 21300000, guid: e4dbea7c0496d0e45b8f3e3bad14c201, type: 3}
+  _properties:
+  - _id: Speed
+    _value: 320
+  - _id: Power
+    _value: 480
+  - _id: Weight
+    _value: 1200

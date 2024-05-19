@@ -1,0 +1,262 @@
+fileFormatVersion: 2
+guid: 777941a99e164eb4b8cd62ed940fa037
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: social_image_icon_facebook
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 47
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: 0
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 47
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline:
+    - - {x: -33.96194, y: -127.5271}
+      - {x: -18.96194, y: -34.52706}
+      - {x: -14.96194, y: -127.5271}
+    - - {x: -15.96194, y: -35.52706}
+      - {x: -14.96194, y: -127.5271}
+      - {x: -18.96194, y: -34.52706}
+    - - {x: -127.9619, y: -61.52706}
+      - {x: -127.9619, y: 59.47294}
+      - {x: -91.96194, y: -97.52706}
+    - - {x: -125.9619, y: 76.47294}
+      - {x: -91.96194, y: -97.52706}
+      - {x: -127.9619, y: 59.47294}
+    - - {x: -99.96194, y: 124.4729}
+      - {x: -91.96194, y: -97.52706}
+      - {x: -125.9619, y: 76.47294}
+    - - {x: -78.96194, y: 127.4729}
+      - {x: -91.96194, y: -97.52706}
+      - {x: -99.96194, y: 124.4729}
+    - - {x: -64.96194, y: -117.5271}
+      - {x: -91.96194, y: -97.52706}
+      - {x: -78.96194, y: 127.4729}
+    - - {x: -7.961937, y: 57.47294}
+      - {x: -64.96194, y: -117.5271}
+      - {x: -78.96194, y: 127.4729}
+    - - {x: 73.03806, y: 127.4729}
+      - {x: -7.961937, y: 57.47294}
+      - {x: -78.96194, y: 127.4729}
+    - - {x: -33.96194, y: -127.5271}
+      - {x: -64.96194, y: -117.5271}
+      - {x: -7.961937, y: 57.47294}
+    - - {x: -18.96194, y: -34.52706}
+      - {x: -33.96194, y: -127.5271}
+      - {x: -7.961937, y: 57.47294}
+    - - {x: 17.03806, y: -127.5271}
+      - {x: -7.961937, y: 57.47294}
+      - {x: 73.03806, y: 127.4729}
+    - - {x: 54.03806, y: -127.5271}
+      - {x: 17.03806, y: -127.5271}
+      - {x: 73.03806, y: 127.4729}
+    - - {x: 120.0381, y: -71.52706}
+      - {x: 54.03806, y: -127.5271}
+      - {x: 73.03806, y: 127.4729}
+    - - {x: 106.0381, y: 99.47294}
+      - {x: 120.0381, y: -71.52706}
+      - {x: 73.03806, y: 127.4729}
+    - - {x: 128.0381, y: 34.47294}
+      - {x: 120.0381, y: -71.52706}
+      - {x: 106.0381, y: 99.47294}
+    - - {x: 128.0381, y: -53.52706}
+      - {x: 120.0381, y: -71.52706}
+      - {x: 128.0381, y: 34.47294}
+    physicsShape:
+    - - {x: -49.96194, y: -35.52706}
+      - {x: -17.96194, y: 0.4729385}
+      - {x: -16.96194, y: 37.47294}
+      - {x: -8.961937, y: 58.47293}
+      - {x: 17.03806, y: 73.47294}
+      - {x: 55.03806, y: 72.47293}
+      - {x: 36.03806, y: 44.47294}
+      - {x: 28.03806, y: 43.47294}
+      - {x: 19.03806, y: 34.47294}
+      - {x: 18.03806, y: 26.47294}
+      - {x: 18.03806, y: 0.4729385}
+      - {x: 20.03806, y: -1.527061}
+      - {x: 53.03806, y: -1.527061}
+      - {x: 48.03806, y: -31.52706}
+      - {x: 48.03806, y: -35.52706}
+      - {x: 20.03806, y: -35.52706}
+      - {x: 17.03806, y: -36.52706}
+      - {x: 18.03806, y: -125.5271}
+      - {x: 31.03806, y: -125.5271}
+      - {x: 47.03806, y: -121.5271}
+      - {x: 73.03806, y: -106.5271}
+      - {x: 81.03806, y: -99.52705}
+      - {x: 99.03806, y: -80.52705}
+      - {x: 109.0381, y: -67.52705}
+      - {x: 120.0381, y: -47.52706}
+      - {x: 127.0381, y: -21.52706}
+      - {x: 127.0381, y: 20.47294}
+      - {x: 123.0381, y: 38.47294}
+      - {x: 111.0381, y: 63.47294}
+      - {x: 102.0381, y: 78.47294}
+      - {x: 79.03806, y: 101.4729}
+      - {x: 61.03806, y: 113.4729}
+      - {x: 43.03806, y: 121.4729}
+      - {x: 18.03806, y: 127.4729}
+      - {x: -17.96194, y: 127.4729}
+      - {x: -45.96193, y: 119.4729}
+      - {x: -64.96194, y: 110.4729}
+      - {x: -76.96194, y: 102.4729}
+      - {x: -98.96193, y: 81.47294}
+      - {x: -111.9619, y: 64.47294}
+      - {x: -123.9619, y: 36.47294}
+      - {x: -127.9619, y: 16.47294}
+      - {x: -127.9619, y: -18.52706}
+      - {x: -124.9619, y: -32.52706}
+      - {x: -115.9619, y: -54.52706}
+      - {x: -104.9619, y: -75.52706}
+      - {x: -84.96194, y: -97.52706}
+      - {x: -68.96194, y: -108.5271}
+      - {x: -48.96193, y: -118.5271}
+      - {x: -38.96194, y: -124.5271}
+      - {x: -27.96194, y: -125.5271}
+      - {x: -18.96194, y: -125.5271}
+      - {x: -17.96194, y: -123.5271}
+      - {x: -17.96194, y: -37.52706}
+      - {x: -19.96194, y: -35.52706}
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

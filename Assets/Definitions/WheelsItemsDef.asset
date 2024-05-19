@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b830bac24f7d0be49aa79643f85be127, type: 3}
+  m_Name: WheelsItemsDef
+  m_EditorClassIdentifier: 
+  _tag: 3
+  _objects:
+  - {fileID: 11400000, guid: 50143d2118f81634f80eac0032c59b14, type: 2}
+  - {fileID: 11400000, guid: a973e5ce88bfd5d4e930dd1ba33f7bbc, type: 2}
+  - {fileID: 11400000, guid: 00c16d3a343b29c4ba831371c8c9f73b, type: 2}
+  - {fileID: 11400000, guid: bf8ab6ae0b6113141a83044acea5768f, type: 2}
+  - {fileID: 11400000, guid: 0264b85477ce6934d983483086aa46f9, type: 2}
+  - {fileID: 11400000, guid: c971e167dfa7f25459438589d7347704, type: 2}
+  - {fileID: 11400000, guid: 271f38f82a57d9242a934e3f7c83bffa, type: 2}
+  - {fileID: 11400000, guid: 058f3c702f0926c4b9c44dd5c49618cf, type: 2}
+  - {fileID: 11400000, guid: 9e4f703ee88a8754495a18751d7694f3, type: 2}
+  - {fileID: 11400000, guid: 7c351142ea3cadb45980b2879a263a99, type: 2}
+  - {fileID: 11400000, guid: e0c5ac68610ed344689e9e4471d4ae74, type: 2}
+  - {fileID: 11400000, guid: 946796a9c30b7884197b86e3a7d86840, type: 2}
+  - {fileID: 11400000, guid: 9e8733e2568fb744885f1ae3cadd26ff, type: 2}
+  - {fileID: 11400000, guid: 62a551d7ef32e944489d271606098803, type: 2}
+  - {fileID: 11400000, guid: 5d4f0ea0359b3164484a17414181375a, type: 2}
+  - {fileID: 11400000, guid: df0d24df5722f4d478a064e68cf1208f, type: 2}
+  - {fileID: 11400000, guid: 7882fb188e3c4bc43a5824c3e7fb6ee6, type: 2}
+  - {fileID: 11400000, guid: 7509edcd978d93b47adfc1703ca9b87d, type: 2}
+  - {fileID: 11400000, guid: 5d4e76a1e3b752e43b04f44abec0271b, type: 2}
+  - {fileID: 11400000, guid: 7ccf4132a20e44941a100ce29230a94e, type: 2}
+  - {fileID: 11400000, guid: 5a87f00a1235bcc4fa7382d3eb26aa12, type: 2}
+  - {fileID: 11400000, guid: f5fb201a97b1a0b48bdc172b014b003f, type: 2}
+  - {fileID: 11400000, guid: 4b7fa657373d6304494cba0c463b2f30, type: 2}
+  - {fileID: 11400000, guid: 0576fc26c7a3a4548b2401992803d9e8, type: 2}

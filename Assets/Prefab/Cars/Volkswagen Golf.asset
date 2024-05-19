@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10ded167b53a27b4d9325e30de8e2002, type: 3}
+  m_Name: Volkswagen Golf
+  m_EditorClassIdentifier: 
+  _name: Volkswagen Golf
+  _id: 0
+  _icon: {fileID: 21300000, guid: 0583cf7b8ca7b8b42a81b0bb122db56d, type: 3}
+  _properties:
+  - _id: Speed
+    _value: 100
+  - _id: Power
+    _value: 50
+  - _id: Weight
+    _value: 1000
