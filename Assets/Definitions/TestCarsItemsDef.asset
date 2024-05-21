@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b830bac24f7d0be49aa79643f85be127, type: 3}
+  m_Name: TestCarsItemsDef
+  m_EditorClassIdentifier: 
+  _tag: 1
+  _objects:
+  - {fileID: 11400000, guid: 44fad155f508f1446821972f8dee6f06, type: 2}
+  - {fileID: 11400000, guid: 9217ed8e55a53d4479b5b4a3fa1199a9, type: 2}
+  - {fileID: 11400000, guid: 4dc0498ee403a41458d626b2f2d0d2e5, type: 2}
+  - {fileID: 11400000, guid: eeb61118b183e6f4e9da0b7ca2e51f70, type: 2}
+  - {fileID: 11400000, guid: 963c830d5e42a11428281f277b11591a, type: 2}

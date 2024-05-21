@@ -469,6 +469,7 @@ GameObject:
   m_Component:
   - component: {fileID: 272681902}
   - component: {fileID: 272681901}
+  - component: {fileID: 272681903}
   m_Layer: 0
   m_Name: CameraControl
   m_TagString: Untagged
@@ -507,6 +508,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1274711015}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &272681903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 272681900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29212658b53250443a671955ecd3c7d6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _speed: 4
+  _virtualCamera: {fileID: 689766119}
 --- !u!1 &502768012
 GameObject:
   m_ObjectHideFlags: 0
@@ -658,7 +673,19 @@ MonoBehaviour:
     m_InheritPosition: 0
     m_OnCameraLive:
       m_PersistentCalls:
-        m_Calls: []
+        m_Calls:
+        - m_Target: {fileID: 272681903}
+          m_TargetAssemblyTypeName: ComponentCameraZoom, Assembly-CSharp
+          m_MethodName: ResetZoom
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   m_LegacyBlendHint: 0
   m_ComponentOwner: {fileID: 1084397616}
 --- !u!4 &689766120
@@ -1647,6 +1674,18 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: cd0dd4be-5956-4804-bf45-27d378de8ff9
     m_ActionName: Player/Drag[/Mouse/leftButton]
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: af67c96f-6634-41a8-9ca9-63c18e01f24c
+    m_ActionName: Player/PrimaryFingerPosition[/Device Simulator Touchscreen/touch0/position]
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 81a02afd-4222-4983-8ba6-e2c60116c283
+    m_ActionName: Player/SecondaryFinderPosition[/Device Simulator Touchscreen/touch1/position]
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: daa99c23-37b6-41c7-a0d6-04830a07ba6e
+    m_ActionName: Player/SecondaryTouchContact[/Device Simulator Touchscreen/touch1/press]
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
