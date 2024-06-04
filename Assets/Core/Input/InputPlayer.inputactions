@@ -15,7 +15,7 @@
                     "initialStateCheck": true
                 },
                 {
-                    "name": "Drag",
+                    "name": "Press",
                     "type": "Button",
                     "id": "cd0dd4be-5956-4804-bf45-27d378de8ff9",
                     "expectedControlType": "Button",
@@ -49,6 +49,15 @@
                     "processors": "",
                     "interactions": "Press",
                     "initialStateCheck": false
+                },
+                {
+                    "name": "Scroll wheel",
+                    "type": "Button",
+                    "id": "e2ac14bd-cc41-4ec7-976f-5734a25d77bc",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
                 }
             ],
             "bindings": [
@@ -78,10 +87,21 @@
                     "name": "",
                     "id": "347683a9-0e8f-4b20-844d-7f738cd41dac",
                     "path": "<Mouse>/leftButton",
-                    "interactions": "Press",
+                    "interactions": "Press(pressPoint=0.5)",
                     "processors": "",
                     "groups": "",
-                    "action": "Drag",
+                    "action": "Press",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "3e2bb812-0159-483f-931f-1791b887fdcb",
+                    "path": "<Touchscreen>/primaryTouch/press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Press",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -115,6 +135,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "SecondaryTouchContact",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "669bf212-06d1-423d-9956-7d84d8952a93",
+                    "path": "<Mouse>/scroll/y",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Scroll wheel",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

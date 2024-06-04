@@ -37,7 +37,7 @@ public partial class @InputPlayer: IInputActionCollection2, IDisposable
                     ""initialStateCheck"": true
                 },
                 {
-                    ""name"": ""Drag"",
+                    ""name"": ""Press"",
                     ""type"": ""Button"",
                     ""id"": ""cd0dd4be-5956-4804-bf45-27d378de8ff9"",
                     ""expectedControlType"": ""Button"",
@@ -71,6 +71,15 @@ public partial class @InputPlayer: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""interactions"": ""Press"",
                     ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""Scroll wheel"",
+                    ""type"": ""Button"",
+                    ""id"": ""e2ac14bd-cc41-4ec7-976f-5734a25d77bc"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
                 }
             ],
             ""bindings"": [
@@ -100,10 +109,21 @@ public partial class @InputPlayer: IInputActionCollection2, IDisposable
                     ""name"": """",
                     ""id"": ""347683a9-0e8f-4b20-844d-7f738cd41dac"",
                     ""path"": ""<Mouse>/leftButton"",
-                    ""interactions"": ""Press"",
+                    ""interactions"": ""Press(pressPoint=0.5)"",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""Drag"",
+                    ""action"": ""Press"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""3e2bb812-0159-483f-931f-1791b887fdcb"",
+                    ""path"": ""<Touchscreen>/primaryTouch/press"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Press"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -139,6 +159,17 @@ public partial class @InputPlayer: IInputActionCollection2, IDisposable
                     ""action"": ""SecondaryTouchContact"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""669bf212-06d1-423d-9956-7d84d8952a93"",
+                    ""path"": ""<Mouse>/scroll/y"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Scroll wheel"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         }
@@ -148,10 +179,11 @@ public partial class @InputPlayer: IInputActionCollection2, IDisposable
         // Player
         m_Player = asset.FindActionMap("Player", throwIfNotFound: true);
         m_Player_Look = m_Player.FindAction("Look", throwIfNotFound: true);
-        m_Player_Drag = m_Player.FindAction("Drag", throwIfNotFound: true);
+        m_Player_Press = m_Player.FindAction("Press", throwIfNotFound: true);
         m_Player_PrimaryFingerPosition = m_Player.FindAction("PrimaryFingerPosition", throwIfNotFound: true);
         m_Player_SecondaryFinderPosition = m_Player.FindAction("SecondaryFinderPosition", throwIfNotFound: true);
         m_Player_SecondaryTouchContact = m_Player.FindAction("SecondaryTouchContact", throwIfNotFound: true);
+        m_Player_Scrollwheel = m_Player.FindAction("Scroll wheel", throwIfNotFound: true);
     }
 
     public void Dispose()
@@ -214,19 +246,21 @@ public partial class @InputPlayer: IInputActionCollection2, IDisposable
     private readonly InputActionMap m_Player;
     private List<IPlayerActions> m_PlayerActionsCallbackInterfaces = new List<IPlayerActions>();
     private readonly InputAction m_Player_Look;
-    private readonly InputAction m_Player_Drag;
+    private readonly InputAction m_Player_Press;
     private readonly InputAction m_Player_PrimaryFingerPosition;
     private readonly InputAction m_Player_SecondaryFinderPosition;
     private readonly InputAction m_Player_SecondaryTouchContact;
+    private readonly InputAction m_Player_Scrollwheel;
     public struct PlayerActions
     {
         private @InputPlayer m_Wrapper;
         public PlayerActions(@InputPlayer wrapper) { m_Wrapper = wrapper; }
         public InputAction @Look => m_Wrapper.m_Player_Look;
-        public InputAction @Drag => m_Wrapper.m_Player_Drag;
+        public InputAction @Press => m_Wrapper.m_Player_Press;
         public InputAction @PrimaryFingerPosition => m_Wrapper.m_Player_PrimaryFingerPosition;
         public InputAction @SecondaryFinderPosition => m_Wrapper.m_Player_SecondaryFinderPosition;
         public InputAction @SecondaryTouchContact => m_Wrapper.m_Player_SecondaryTouchContact;
+        public InputAction @Scrollwheel => m_Wrapper.m_Player_Scrollwheel;
         public InputActionMap Get() { return m_Wrapper.m_Player; }
         public void Enable() { Get().Enable(); }
         public void Disable() { Get().Disable(); }
@@ -239,9 +273,9 @@ public partial class @InputPlayer: IInputActionCollection2, IDisposable
             @Look.started += instance.OnLook;
             @Look.performed += instance.OnLook;
             @Look.canceled += instance.OnLook;
-            @Drag.started += instance.OnDrag;
-            @Drag.performed += instance.OnDrag;
-            @Drag.canceled += instance.OnDrag;
+            @Press.started += instance.OnPress;
+            @Press.performed += instance.OnPress;
+            @Press.canceled += instance.OnPress;
             @PrimaryFingerPosition.started += instance.OnPrimaryFingerPosition;
             @PrimaryFingerPosition.performed += instance.OnPrimaryFingerPosition;
             @PrimaryFingerPosition.canceled += instance.OnPrimaryFingerPosition;
@@ -251,6 +285,9 @@ public partial class @InputPlayer: IInputActionCollection2, IDisposable
             @SecondaryTouchContact.started += instance.OnSecondaryTouchContact;
             @SecondaryTouchContact.performed += instance.OnSecondaryTouchContact;
             @SecondaryTouchContact.canceled += instance.OnSecondaryTouchContact;
+            @Scrollwheel.started += instance.OnScrollwheel;
+            @Scrollwheel.performed += instance.OnScrollwheel;
+            @Scrollwheel.canceled += instance.OnScrollwheel;
         }
 
         private void UnregisterCallbacks(IPlayerActions instance)
@@ -258,9 +295,9 @@ public partial class @InputPlayer: IInputActionCollection2, IDisposable
             @Look.started -= instance.OnLook;
             @Look.performed -= instance.OnLook;
             @Look.canceled -= instance.OnLook;
-            @Drag.started -= instance.OnDrag;
-            @Drag.performed -= instance.OnDrag;
-            @Drag.canceled -= instance.OnDrag;
+            @Press.started -= instance.OnPress;
+            @Press.performed -= instance.OnPress;
+            @Press.canceled -= instance.OnPress;
             @PrimaryFingerPosition.started -= instance.OnPrimaryFingerPosition;
             @PrimaryFingerPosition.performed -= instance.OnPrimaryFingerPosition;
             @PrimaryFingerPosition.canceled -= instance.OnPrimaryFingerPosition;
@@ -270,6 +307,9 @@ public partial class @InputPlayer: IInputActionCollection2, IDisposable
             @SecondaryTouchContact.started -= instance.OnSecondaryTouchContact;
             @SecondaryTouchContact.performed -= instance.OnSecondaryTouchContact;
             @SecondaryTouchContact.canceled -= instance.OnSecondaryTouchContact;
+            @Scrollwheel.started -= instance.OnScrollwheel;
+            @Scrollwheel.performed -= instance.OnScrollwheel;
+            @Scrollwheel.canceled -= instance.OnScrollwheel;
         }
 
         public void RemoveCallbacks(IPlayerActions instance)
@@ -290,9 +330,10 @@ public partial class @InputPlayer: IInputActionCollection2, IDisposable
     public interface IPlayerActions
     {
         void OnLook(InputAction.CallbackContext context);
-        void OnDrag(InputAction.CallbackContext context);
+        void OnPress(InputAction.CallbackContext context);
         void OnPrimaryFingerPosition(InputAction.CallbackContext context);
         void OnSecondaryFinderPosition(InputAction.CallbackContext context);
         void OnSecondaryTouchContact(InputAction.CallbackContext context);
+        void OnScrollwheel(InputAction.CallbackContext context);
     }
 }

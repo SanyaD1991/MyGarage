@@ -11,6 +11,7 @@ namespace Core.UI
         [SerializeField] private Image _icon;
         [SerializeField] private Image Border;
         [SerializeField] private Button _bt;
+        [SerializeField] private Image _Block;
         private ObjectItem _item;
         private ListPlaceholder _listParent;
         private SpawnManager _spawnManager;
@@ -26,6 +27,12 @@ namespace Core.UI
             _tag = tag;
             SetIcon();
             _id = id;
+
+            if (item.isBlock)
+            {
+                _bt.interactable = false;
+                _Block.enabled = true;
+            }
         }
 
         public int Id => _id;

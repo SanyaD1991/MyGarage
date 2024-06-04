@@ -17,6 +17,7 @@ namespace Core.Components
         private float cinemachineTargetPitch;
 
         private Vector2 look;
+        private bool isPress;
 
         private void Start()
         {
@@ -31,7 +32,7 @@ namespace Core.Components
 
         private void CameraRotation()
         {
-            if (!IsPointerOverUIObject())
+            if (!IsPointerOverUIObject() && isPress)
             {
                 cinemachineTargetYaw += look.x;
                 cinemachineTargetPitch += look.y * -1;
@@ -53,6 +54,11 @@ namespace Core.Components
         public void SetVectorLook(Vector2 vectorLook)
         {
             look = vectorLook * _intensityRotation;            
+        }
+
+        public void SetBool(bool press)
+        {
+            isPress = press;
         }
 
         //необычное решение сделать игнор вращения камеры когда скролем по UI

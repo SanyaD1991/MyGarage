@@ -16,3 +16,5 @@ MonoBehaviour:
   _objects:
   - {fileID: 11400000, guid: 4207fadba630dc8439a25781528cc94e, type: 2}
   - {fileID: 11400000, guid: d0a48d2eb812f364a8306d475985e1ab, type: 2}
+  - {fileID: 11400000, guid: 629e76b59b810d64ea6e6a27c301e2d9, type: 2}
+  - {fileID: 11400000, guid: b2342de2766fe0045a67ccb082a0054e, type: 2}
